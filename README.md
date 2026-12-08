@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/UT_Arlington-Computer_Engineering_%C2%B7_2028-8B5CF6?style=for-the-badge&labelColor=0B1026" alt="UT Arlington: Computer Engineering, 2028" />
+  <img src="https://img.shields.io/badge/UT_Arlington-Computer_Engineering_%C2%B7_2028-8B5CF6?style=for-the-badge&labelColor=0B1026" alt="UT Arlington: Computer Engineering, 2029" />
   <img src="https://img.shields.io/badge/UTA-Honors_College-8B5CF6?style=for-the-badge&labelColor=0B1026" alt="UTA Honors College" />
   <img src="https://img.shields.io/badge/IEEE-Member-8B5CF6?style=for-the-badge&labelColor=0B1026" alt="IEEE Member" />
 </p>
