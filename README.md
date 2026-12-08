@@ -18,14 +18,13 @@
 
 ## 🔌 about
 
-- 🎓 **Studying:** B.S. Computer Engineering at UT Arlington (switched over from CS after my first year)
+- 🎓 **Studying:** B.S. Computer Engineering at UT Arlington
 - 📍 **Based in:** Arlington, Texas
 - 🧑‍🏫 **Now:** PLTL Leader for CSE 1310, bugHouse tutor, and Honors College Advocate
 - 🎯 **Focus:** chip design (RTL, Verilog) · embedded systems · firmware
 - 🛡️ **Side interest:** OT/ICS cybersecurity, since the stuff that runs the physical world should be hard to break
 - 🌱 **Learning:** digital design · microcontrollers · cleaner low-level C
 - 🚀 **Goal:** work on the hardware that everything else runs on
-- 💬 **Ask me about:** CS vs CE, switching majors, or surviving a heavy class schedule
 
 ## 🧰 stack
 
