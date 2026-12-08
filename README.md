@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/UT_Arlington-CpE_'28-0064B1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/UT_Arlington-CpE_'29-0064B1?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Honors_College-Member-C75B12?style=for-the-badge" />
   <img src="https://img.shields.io/badge/IEEE-Member-00629B?style=for-the-badge&logo=ieee&logoColor=white" />
 </p>
